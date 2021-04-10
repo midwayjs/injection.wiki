@@ -10,10 +10,8 @@ midway 默认使用 [injection](https://www.npmjs.com/package/injection) 这个�
 
 你不仅可以在 Midway 的开发过程中用到它，如果你希望，它也可以在你的模块开发中帮助到你，它可以单独使用，也可以和现有框架集成，比如 `koa`, `thinkjs` 等。
 
-::: tip
 我们在 midway 包上做了自动导出，所以 injection 包中的模块，都能从 midway 中获取到。
 import {Container} from 'injection' 和 import {Container} from 'midway' 是一样的。
-:::
 
 ## IoC 概览
 
@@ -577,9 +575,7 @@ export class BaseService {
 } 
 ```
 
-::: tip
 在 midway 中可以在 src/app.ts 中进行添加。
-:::
 
 
 ## 通过依赖图排错
@@ -602,6 +598,5 @@ console.log(newTree);
 
 也可以通过安装 `graphviz` 等工具将文本树转化为图片形式。
 
-::: tip
 midway 在启动时会将依赖树生成到 /run 目录下，方便排错。
-:::
+
